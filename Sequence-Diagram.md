@@ -1,5 +1,6 @@
 ## 1. 임시 회원가입
-![image](https://github.com/user-attachments/assets/4c5d310d-85db-4590-84dd-8665b0c644a6)
+![image](https://github.com/user-attachments/assets/5009c6a0-3853-4020-8dd2-70d3eeba001d)
+
 
 
 ## 2. 좌석 예약 서비스 이용 회원 대기 토큰 생성 
