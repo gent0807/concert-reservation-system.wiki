@@ -22,6 +22,8 @@
 
 
 ## 5. 콘서트 예약 가능 날짜 조회(concert_details, 선택한 콘서트의 예약 가능한 실제 공연 정보 조회)
+![image](https://github.com/user-attachments/assets/eea4cc51-283d-4fdd-862f-b1b86caa17ac)
+
 
 ## 6. 선택한 실제 공연의 예약 가능 좌석 목록 조회
 
