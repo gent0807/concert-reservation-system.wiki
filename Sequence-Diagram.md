@@ -13,7 +13,9 @@
 
 
 
-## 4. 좌석 예약 서비스 이용 회원 대기 토큰 정보 미리 등록해놓은 expire 스케줄러로 수정(상태 expired로 하고, deleted_at에 데이터 추가)  
+## 4. 좌석 예약 서비스 이용 회원 대기 토큰 정보 미리 등록해놓은 expire 스케줄러로 수정(상태 expired로 하고, deleted_at에 데이터 추가) 
+![image](https://github.com/user-attachments/assets/8586b4c7-f671-4132-abd4-1a52eda6b994)
+ 
 
 ## 4. 콘서트 목록 조회(concert_basics)
 
