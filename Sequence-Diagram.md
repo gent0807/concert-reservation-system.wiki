@@ -1,5 +1,6 @@
 ## 1. 임시 회원가입
-![image](https://github.com/user-attachments/assets/5009c6a0-3853-4020-8dd2-70d3eeba001d)
+![image](https://github.com/user-attachments/assets/4ee9a140-9efc-4dfd-a872-267c903b42b2)
+
 
 
 
