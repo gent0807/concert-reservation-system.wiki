@@ -17,7 +17,9 @@
 ![image](https://github.com/user-attachments/assets/8586b4c7-f671-4132-abd4-1a52eda6b994)
  
 
-## 4. 콘서트 목록 조회(concert_basics)
+## 4. 콘서트 기본 정보 목록 조회(concert_basics)
+![image](https://github.com/user-attachments/assets/c4c9e039-e5e3-4e76-85e6-232a427a779e)
+
 
 ## 5. 콘서트 예약 가능 날짜 조회(concert_details, 선택한 콘서트의 예약 가능한 실제 공연 정보 조회)
 
