@@ -8,8 +8,9 @@
 ![image](https://github.com/user-attachments/assets/6fa6c5dd-e5ce-4c5e-b28b-39bd169feda4)
 
 
-
 ## 3. 좌석 예약 서비스 이용 회원 대기 토큰 정보 미리 등록해놓은 active 스케줄러로 수정(상태 active로)
+![image](https://github.com/user-attachments/assets/c7fbca2a-59b9-4b28-95db-dccad7d6a905)
+
 
 ## 4. 좌석 예약 서비스 이용 회원 대기 토큰 정보 미리 등록해놓은 expire 스케줄러로 수정(상태 expired로 하고, deleted_at에 데이터 추가)  
 
