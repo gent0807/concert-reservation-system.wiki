@@ -5,7 +5,8 @@
 
 
 ## 2. 좌석 예약 서비스 이용 회원 대기 토큰 생성 
-![image](https://github.com/user-attachments/assets/6bdfa06c-d5e3-4b82-8140-69e16d84c91e)
+![image](https://github.com/user-attachments/assets/6fa6c5dd-e5ce-4c5e-b28b-39bd169feda4)
+
 
 
 ## 3. 좌석 예약 서비스 이용 회원 대기 토큰 정보 미리 등록해놓은 active 스케줄러로 수정(상태 active로)
